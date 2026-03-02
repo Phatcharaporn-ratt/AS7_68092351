@@ -1,0 +1,67 @@
+/* วิดีโอเต็มจอ */
+#bgVideo {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    z-index: -1;
+    filter: brightness(0.8);
+}
+
+/* จัดกลางจอ */
+.container {
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+/* การ์ดแบบกล่องลอย */
+.card {
+    width: 100%;
+    max-width: 500px;   /* ทำให้เล็กแบบในรูปขวา */
+
+    background: rgba(255, 255, 255, 0.75) !important;
+    backdrop-filter: blur(15px);
+    -webkit-backdrop-filter: blur(15px);
+
+    border-radius: 20px;
+    border: none;
+
+    box-shadow: 0 30px 60px rgba(0,0,0,0.4);
+    padding: 10px;
+}
+
+
+.card-header {
+    background: transparent !important;
+    color: black !important;
+    font-size: 26px;
+    font-weight: bold;
+    text-align: center;
+    border-bottom: none;
+}
+
+/* ปุ่ม Play Stop */
+.video-controls {
+    position: fixed;
+    bottom: 30px;
+    left: 50%;
+    transform: translateX(-50%);
+    z-index: 10;
+}
+
+/* ชื่อด้านบน */
+.top-name {
+    position: absolute;
+    top: 40px;     
+    right: 40px;    
+
+    font-size: 32px;
+    font-weight: 600;
+
+    color: rgba(255, 255, 255, 0.6); 
+    letter-spacing: 1px;
+}

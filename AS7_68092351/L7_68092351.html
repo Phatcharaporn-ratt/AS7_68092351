@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+
+   
+    <link rel="stylesheet" href="CSS and JS/style.css">
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css" rel="stylesheet">
+</head>
+
+<body>
+  <video autoplay muted loop id="bgVideo">
+    <source src="204006-923133925_small.mp4" type="video/mp4">
+  </video>
+<h1 class="top-name">Phatcharaporn Rattanamongkolmunee</h1>
+
+<!-- การ์ดฟุตเตอร์สำหรับปุ่ม Play และ Stop -->
+        <div class="video-controls">
+            <button class="btn btn-warning" onclick="document.querySelector('video').play()">
+                <i class="bi bi-play-circle"></i> Play
+                
+            </button>
+            <button class="btn btn-danger" onclick="document.querySelector('video').pause()">
+                <i class="bi bi-stop-circle"></i> Stop
+            </button>
+        </div>
+
+<div class="container vh-100 d-flex justify-content-center align-items-center">
+
+  <div class="card shadow">
+    
+    <div class="card-header text-center fw-bold">
+      แบบฟอร์มลงทะเบียน
+    </div>
+
+    <div class="card-body">
+
+      <form action="#" method="post">
+
+        <div class="mb-3">
+          <label class="form-label">ชื่อ-นามสกุล</label>
+          <input type="text" class="form-control" placeholder="กรุณากรอกชื่อ-นามสกุล" required>
+        </div>
+
+        <div class="mb-3">
+          <label class="form-label">อีเมล</label>
+          <input type="email" class="form-control" placeholder="example@domain.com" required>
+        </div>
+
+        <div class="mb-3">
+          <label class="form-label">รหัสผ่าน</label>
+          <input type="password" class="form-control" required>
+        </div>
+
+        <div class="mb-3">
+          <label class="form-label d-block">เพศ</label>
+          <div class="form-check form-check-inline">
+            <input class="form-check-input" type="radio" name="gender" value="male">
+            <label class="form-check-label">ชาย</label>
+          </div>
+          <div class="form-check form-check-inline">
+            <input class="form-check-input" type="radio" name="gender" value="female">
+            <label class="form-check-label">หญิง</label>
+          </div>
+        </div>
+
+        <div class="mb-3">
+          <label class="form-label">ตำแหน่ง</label>
+          <select class="form-select" required>
+            <option selected disabled>กรุณาเลือกตำแหน่ง</option>
+            <option>Manager</option>
+            <option>Developer</option>
+            <option>Designer</option>
+            <option>Marketing</option>
+          </select>
+        </div>
+
+        <button type="submit" class="btn btn-success">ลงทะเบียน</button>
+        <button type="reset" class="btn btn-danger">ล้างข้อมูล</button>
+
+      </form>
+
+    </div>
+  </div>
+</div>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+
+</body>
+</html>
